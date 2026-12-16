@@ -1,0 +1,6 @@
+.tmp_commit_msg.txt
+*.log
+*.bak
+.env
+node_modules/
+.local-test/
